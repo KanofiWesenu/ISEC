@@ -1,0 +1,26 @@
+{
+  "name": "new-folder-(2)",
+  "version": "1.0.0",
+  "description": "This is my first GitHub project.",
+  "main": "test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kua-University/ISEC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kua-University/ISEC/issues"
+  },
+  "homepage": "https://github.com/kua-University/ISEC#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}
